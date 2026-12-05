@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - StockPro</title>
+    <link rel="stylesheet" href="Settings.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- =========== SIDEBAR =========== -->
+        <aside class="sidebar">
+
+            <a class="brand" href="../index.html">
+                <img src="../assets/StockPro%20Purple%20Cube%20Logo.png" alt="StockPro logo" width="140">
+            </a>
+
+            <nav class="side-nav">
+                <a href="../dashboard/dashboard.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                    Dashboard
+                </a>
+                <br>
+                <a href="../inventory/inventory.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg>
+                    Inventory
+                </a>
+                <br>
+                <a href="../purchase/purchase.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+                    Purchases
+                </a>
+                <br>
+                <a href="../sales/sales.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1"/></svg>
+                    Sales
+                </a>
+                <br>
+                <a href="../suppliers/suppliers.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+                    Suppliers
+                </a>
+                <br>
+                <a href="../customers/customers.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+                    Customers
+                </a>
+                <br>
+                <a href="../reports/reports.html">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                    Reports
+                </a>
+                <br>
+                <a href="../settings/settings.html" class="active">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="user">
+                <div class="avatar">SP</div>
+                <div class="user-info">
+                    <strong>StockPro Ltd</strong>
+                </div>
+                <svg class="user-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </div>
+
+        </aside>
+
+
+        <!-- =========== MAIN CONTENT =========== -->
+        <main class="content">
+
+            <form action="#" onsubmit="return false">
+
+                <!-- Top bar -->
+                <header class="topbar">
+
+                    <div class="title-wrap">
+                        <div class="title-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+                        </div>
+                        <div class="page-title">
+                            <h1>Settings</h1>
+                            <p class="page-sub">Manage your account, business, and app preferences.</p>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-add">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+                        Save Changes
+                    </button>
+
+                </header>
+
+
+                <!-- Tabs -->
+                <div class="tabs">
+                    <a href="#general" class="tab active">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+                        General
+                    </a>
+                    <a href="#business" class="tab">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                        Business
+                    </a>
+                    <a href="#notifications" class="tab">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+                        Notifications
+                    </a>
+                    <a href="#security" class="tab">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        Security
+                    </a>
+                    <a href="#appearance" class="tab">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="10" r="1"/></svg>
+                        Appearance
+                    </a>
+                    <a href="#integrations" class="tab">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-3a2 2 0 0 1-2-2V2M9 7H6a2 2 0 0 0-2 2v11h6V9a2 2 0 0 0-1-2zM15 7h5v13h-5z"/></svg>
+                        Integrations
+                    </a>
+                </div>
+
+
+                <!-- Row 1: General + Business -->
+                <section class="settings-grid two">
+
+                    <!-- General settings -->
+                    <article class="card" id="general">
+
+                        <div class="card-head">
+                            <div class="head-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+                            </div>
+                            <div>
+                                <h3>General Settings</h3>
+                                <p>Configure your basic account details.</p>
+                            </div>
+                        </div>
+
+                        <div class="card-body split">
+
+                            <div class="fields">
+
+                                <div class="field">
+                                    <label for="biz-name">Business Name</label>
+                                    <input type="text" id="biz-name" value="StockPro Ltd">
+                                </div>
+
+                                <div class="field">
+                                    <label for="email">Email Address</label>
+                                    <div class="input-icon">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+                                        <input type="email" id="email" value="hello@stockpro.com">
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label for="phone">Phone Number</label>
+                                    <div class="input-icon">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                                        <input type="tel" id="phone" value="+234 801 234 5678">
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label for="timezone">Timezone</label>
+                                    <div class="input-icon">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+                                        <select id="timezone">
+                                            <option>(GMT +1) West Africa Time</option>
+                                            <option>(GMT +0) Greenwich Mean Time</option>
+                                            <option>(GMT +2) Central Africa Time</option>
+                                            <option>(GMT +3) East Africa Time</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="logo-box">
+                                <div class="logo-preview">
+                                    <svg width="90" height="90" viewBox="0 0 100 100"><path d="M50 6l38 22v44L50 94 12 72V28z" fill="#6d3df0"/><path d="M50 22l24 14v28L50 78 26 64V36z" fill="#fff"/><path d="M50 36l12 7v14l-12 7-12-7V43z" fill="#8c63ff"/></svg>
+                                </div>
+                                <label class="logo-btn" for="logo-file">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+                                    Change Logo
+                                </label>
+                                <input type="file" id="logo-file" accept="image/*" hidden>
+                                <small>Recommended: 512x512px</small>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Business settings -->
+                    <article class="card" id="business">
+
+                        <div class="card-head">
+                            <div class="head-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                            </div>
+                            <div>
+                                <h3>Business Settings</h3>
+                                <p>Manage your business information.</p>
+                            </div>
+                        </div>
+
+                        <div class="card-body split">
+
+                            <div class="fields">
+
+                                <div class="field">
+                                    <label for="biz-type">Business Type</label>
+                                    <div class="input-icon">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1-5h16l1 5M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
+                                        <select id="biz-type">
+                                            <option>Retail</option>
+                                            <option>Wholesale</option>
+                                            <option>Manufacturing</option>
+                                            <option>Services</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label for="address">Business Address</label>
+                                    <div class="input-icon top">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                        <textarea id="address" rows="2">Lagos, Nigeria</textarea>
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label for="currency">Currency</label>
+                                    <div class="input-icon">
+                                        <span class="naira">₦</span>
+                                        <select id="currency">
+                                            <option>Nigerian Naira (NGN)</option>
+                                            <option>US Dollar (USD)</option>
+                                            <option>British Pound (GBP)</option>
+                                            <option>Euro (EUR)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="store-art" aria-hidden="true">
+                                <svg width="150" height="150" viewBox="0 0 150 150">
+                                    <circle cx="75" cy="75" r="70" fill="#ede8fb"/>
+                                    <rect x="40" y="40" width="70" height="12" rx="3" fill="#6d3df0"/>
+                                    <path d="M34 52h82l-6 22H40z" fill="#a78bfa"/>
+                                    <path d="M44 52v22M54 52v22M64 52v22M74 52v22M84 52v22M94 52v22M104 52v22" stroke="#fff" stroke-width="3"/>
+                                    <rect x="42" y="74" width="66" height="44" fill="#c9b8fb"/>
+                                    <rect x="52" y="84" width="22" height="20" rx="2" fill="#6d3df0"/>
+                                    <rect x="82" y="84" width="16" height="34" rx="2" fill="#8c63ff"/>
+                                    <rect x="36" y="118" width="78" height="5" rx="2" fill="#6d3df0"/>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Row 2: Notifications + Security + Appearance -->
+                <section class="settings-grid three">
+
+                    <!-- Notification preferences -->
+                    <article class="card" id="notifications">
+
+                        <div class="card-head">
+                            <div class="head-icon plain">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9z"/><path d="M13.7 21a2 2 0 0 1-3.4 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            </div>
+                            <div>
+                                <h3>Notification Preferences</h3>
+                                <p>Choose what notifications you receive.</p>
+                            </div>
+                        </div>
+
+                        <ul class="option-list">
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></span>
+                                <span class="opt-name">Low Stock Alerts</span>
+                                <label class="switch"><input type="checkbox" checked aria-label="Low stock alerts"><span class="slider"></span></label>
+                            </li>
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg></span>
+                                <span class="opt-name">Order Updates</span>
+                                <label class="switch"><input type="checkbox" checked aria-label="Order updates"><span class="slider"></span></label>
+                            </li>
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></span>
+                                <span class="opt-name">Sales Reports</span>
+                                <label class="switch"><input type="checkbox" checked aria-label="Sales reports"><span class="slider"></span></label>
+                            </li>
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"/></svg></span>
+                                <span class="opt-name">System Updates</span>
+                                <label class="switch"><input type="checkbox" aria-label="System updates"><span class="slider"></span></label>
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- Security settings -->
+                    <article class="card" id="security">
+
+                        <div class="card-head">
+                            <div class="head-icon plain">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <h3>Security Settings</h3>
+                                <p>Keep your account secure.</p>
+                            </div>
+                        </div>
+
+                        <ul class="option-list">
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+                                <span class="opt-name">Change Password</span>
+                                <button type="button" class="mini-btn solid">Update</button>
+                            </li>
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+                                <span class="opt-name">
+                                    Two-Factor Authentication
+                                    <small>Add an extra layer of security.</small>
+                                </span>
+                                <label class="switch"><input type="checkbox" checked aria-label="Two-factor authentication"><span class="slider"></span></label>
+                            </li>
+
+                            <li>
+                                <span class="opt-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                                <span class="opt-name">
+                                    Login Sessions
+                                    <small>Manage your active sessions.</small>
+                                </span>
+                                <button type="button" class="mini-btn">View</button>
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- Appearance settings -->
+                    <article class="card" id="appearance">
+
+                        <div class="card-head">
+                            <div class="head-icon plain">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="10" r="1.5" fill="#fff"/><circle cx="12" cy="7" r="1.5" fill="#fff"/><circle cx="16" cy="10" r="1.5" fill="#fff"/></svg>
+                            </div>
+                            <div>
+                                <h3>Appearance Settings</h3>
+                                <p>Customize the look and feel.</p>
+                            </div>
+                        </div>
+
+                        <div class="pref-row">
+                            <span class="pref-label">Theme</span>
+
+                            <div class="segmented">
+                                <label>
+                                    <input type="radio" name="theme" value="light" checked>
+                                    <span>☀ Light</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="theme" value="dark">
+                                    <span>☾ Dark</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="theme" value="auto">
+                                    <span>▭ Auto</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pref-row">
+                            <span class="pref-label">Primary Color</span>
+
+                            <div class="colors">
+                                <label><input type="radio" name="color" value="purple" checked aria-label="Purple"><span class="swatch c-purple"></span></label>
+                                <label><input type="radio" name="color" value="blue" aria-label="Blue"><span class="swatch c-blue"></span></label>
+                                <label><input type="radio" name="color" value="green" aria-label="Green"><span class="swatch c-green"></span></label>
+                                <label><input type="radio" name="color" value="orange" aria-label="Orange"><span class="swatch c-orange"></span></label>
+                                <label><input type="radio" name="color" value="red" aria-label="Red"><span class="swatch c-red"></span></label>
+                                <label><input type="radio" name="color" value="gray" aria-label="Gray"><span class="swatch c-gray"></span></label>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </section>
+
+            </form>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

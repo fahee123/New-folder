@@ -1,0 +1,323 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --purple: #5b2bd6;
+    --purple-dark: #4a1fc0;
+    --ink: #0f0d1a;
+    --text: #4a4760;
+
+    --font: "Plus Jakarta Sans", system-ui, -apple-system,
+            "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    color: var(--ink);
+    line-height: 1.5;
+    min-height: 100vh;
+
+    background: radial-gradient(
+        900px 520px at 85% 22%,
+        #e9e1ff 0%,
+        transparent 70%
+    ), #f8f6ff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =================================
+   PAGE LAYOUT
+================================== */
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 32px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 36px 32px;
+
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px -20px rgba(91, 43, 214, 0.35);
+    text-align: center;
+}
+
+.auth-logo {
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.auth-logo img {
+    display: block;
+    width: 150px;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+.auth-card h1 {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+}
+
+.auth-sub {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 24px;
+}
+
+
+/* =================================
+   FORM FIELDS
+================================== */
+
+.field {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 13px 14px;
+
+    font-family: var(--font);
+    font-size: 15px;
+    color: var(--ink);
+
+    background: #faf9ff;
+    border: 1.5px solid #ddd8f0;
+    border-radius: 10px;
+
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input::placeholder {
+    color: #9a96b0;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(91, 43, 214, 0.15);
+}
+
+.field input.invalid {
+    border-color: #dc2626;
+}
+
+.error {
+    min-height: 18px;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #dc2626;
+}
+
+
+/* =================================
+   LOGIN EXTRAS (show password + forgot password)
+================================== */
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.show-pass {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.show-pass input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--purple);
+    cursor: pointer;
+}
+
+.forgot {
+    font-weight: 500;
+    color: var(--purple);
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   MAIN BUTTON (Sign Up / Log In)
+================================== */
+
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+
+    background: var(--purple);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+
+    box-shadow: 0 10px 22px -8px rgba(91, 43, 214, 0.6);
+    transition: transform 0.15s, background 0.2s;
+}
+
+.auth-btn:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   LINK BUTTON
+   <a href="..." class="btn">Text</a>
+   Full width: class="btn btn-block"
+================================== */
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+
+    background: var(--purple);
+    border-radius: 999px;
+
+    box-shadow: 0 10px 22px -8px rgba(91, 43, 214, 0.6);
+    transition: transform 0.15s, background 0.2s;
+}
+
+.btn:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+
+/* =================================
+   DIVIDER
+================================== */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 24px 0 18px;
+
+    font-size: 13px;
+    color: #8a86a0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e3def5;
+}
+
+
+/* =================================
+   SOCIAL BUTTONS
+================================== */
+
+.social-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.social-btns button {
+    padding: 12px;
+
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+
+    background: #fff;
+    border: 1.5px solid #ddd8f0;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.social-btns button:hover {
+    border-color: var(--purple);
+    background: #faf9ff;
+}
+
+
+/* =================================
+   SWITCH LINK
+================================== */
+
+.auth-switch {
+    margin-top: 22px;
+    font-size: 14px;
+    color: var(--text);
+}
+
+.auth-switch a {
+    font-weight: 600;
+    color: var(--purple);
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   SMALL SCREENS
+================================== */
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 28px 20px;
+    }
+}
